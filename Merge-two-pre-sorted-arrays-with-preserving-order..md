@@ -5,11 +5,11 @@ _For example if the input arrays are [1,2,5] and [2,3] then the result should be
 
 Most of the time until input arrays are assumed to be extremely huge and/or until our target function is used too often all over the code, I'd use just something like this without even thinking if input arrays was pre-sorted or not:
 
-`function mergeOrdered(arr1, arr2) {`
-    `var r = arr1.concat(arr2);`
-    `r.sort();`
-    `return r;`
-`}`
+`function mergeOrdered(arr1, arr2) {
+    var r = arr1.concat(arr2);
+    r.sort();
+    return r;
+}`
 
 But of course it's not the answer that an author of the initial task had in his mind )) Thus here's 
 the most effective way I could come up with so far:
