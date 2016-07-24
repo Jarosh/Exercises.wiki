@@ -24,7 +24,7 @@ _* expected worst-case space complexity is O(1)._
 
 ***
 
-Ok, here we are... people with no math background but with a need to pass another test :) Fortunately, such kind of tests could be visualized on paper and then all the obvious patterns could be extracted and converted to the code. 
+Ok, here we are... people with no math background but with a need to pass another test :) Fortunately, such kind of tests could be visualized on paper and then all the obvious patterns could be extracted and converted to the code literally by guess.
 
 First of all, don't get yourself caught. The task is not that much about calculating the minimal number of steps to a destination point, but more about figuring out whether that specific point could be reached out at all.
 
