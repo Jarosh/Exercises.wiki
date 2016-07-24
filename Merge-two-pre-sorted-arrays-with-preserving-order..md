@@ -1,6 +1,8 @@
 _Write a function that accepts 2 arrays. The arrays contain numbers and each input array is already sorted in increasing order. The function should create and return another array which contains all of the numbers that are in the 2 input arrays. The numbers in the returned array should also be sorted in increasing order. The goal is to write code that executes as fast as possible for large arrays._
 _For example if the input arrays are [1,2,5] and [2,3] then the result should be [1,2,2,3,5]_
 
+***
+
 **JavaScript**
 
 Most of the time until input arrays are assumed to be extremely huge and/or until our target function is used too often all over the code, I'd use just something like this without even thinking if input arrays was pre-sorted or not:
