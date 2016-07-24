@@ -1,11 +1,29 @@
-The knight is the piece in the game of chess that, in one turn, can move two squares horizontally and one square vertically or two squares vertically and one square horizontally.
+_The knight is the piece in the game of chess that, in one turn, can move two squares horizontally and one square vertically or two squares vertically and one square horizontally._
 
-An infinite chessboard is given. All of its squares are empty except for the square with coordinates  (0,0), where a knight stands.
+_An infinite chessboard is given. All of its squares are empty except for the square with coordinates  (0,0), where a knight stands._
 
-Write a function:
+_Write a function:_
 
-`def solution(A, B)`
+_`def solution(A, B)`_
 
-that, given two numbers A and B, returns the minimum number of turns required for the knight to move from square (0,0) to square (A,B). The function should return -1 if the knight cannot reach the given square. The function should return  -2 if the required number of turns exceeds 100,000,000.
+_that, given two numbers A and B, returns the minimum number of turns required for the knight to move from square (0,0) to square (A,B). The function should return -1 if the knight cannot reach the given square. The function should return  -2 if the required number of turns exceeds 100,000,000._
 
-For example, given A=4 and B=5 the function should return 3, because the knight requires three turns to move from square (0,0) to square (4,5):
+_For example, given A=4 and B=5 the function should return 3, because the knight requires three turns to move from square (0,0) to square (4,5):_
+
+_* in the first turn the knight moves from square (0,0) to square (2,1);_
+_* in the second turn the knight moves from square (2,1) to square (3,3);_
+_* in the thirs turn the knight moves from square (3,3) to square (4,5);_
+
+_Assume that:_
+_* A and B are integers within the range [-100,000,000...100,000,000]_
+
+_Complexity:_
+_* expected worst-case time complexity is O(1);_
+_* expected worst-case space complexity is O(1)._
+
+
+Ok, here we are... people with no math background but with a need to pass another test :) Fortunately, such kind of tests could be visualized on paper and then all the obvious patterns could be extracted and converted to the code. 
+
+First of all, don't get yourself caught. The task is not that much about calculating the minimal number of steps to a destination point, but more about figuring out whether that specific point could be reached out at all.
+
+Let's do some paperwork:
