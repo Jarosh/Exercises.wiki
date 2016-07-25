@@ -38,5 +38,5 @@ As you may have guessed black boxes stay for two ultimate pathes: as if we've mo
 
 where 0.5 and 2 are ratios of X to Y describing our boundaries in between of those potentially reacheable out points may be met. Yes, that's that nasty word - 'potentially', because not every point that's inside could be reached out as well.
 
-![](https://github.com/Jarosh/Exercises/blob/master/path-of-chess-knight/path-of-chess-knight-01.png?raw=true)
+![](https://github.com/Jarosh/Exercises/blob/master/path-of-chess-knight/path-of-chess-knight-02.png?raw=true)
 
