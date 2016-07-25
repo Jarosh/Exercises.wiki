@@ -33,5 +33,10 @@ Let's do some paperwork:
 ![](https://github.com/Jarosh/Exercises/blob/master/path-of-chess-knight/path-of-chess-knight-01.png?raw=true)
 
 As you may have guessed black boxes stay for two ultimate pathes: as if we've moved exclusively two squares horizontally and one square vertically or two squares vertically and one square horizontally all way long. Those two pathes are showing us a sort of a boundaries, there're obviously no points that could be reached out with given moving rules outside in that quadrant (whatever is described below is so far about that quadrant I where X and Y are both positive until otherwise specified), and here's how one may describe every point inside (inclusively) those boundaries:
-( x >= 0.5 && x <= 2 ) 
+
+> ( x >= 0.5 && x <= 2 ) 
+
 where 0.5 and 2 are ratios of X to Y describing our boundaries in between of those potentially reacheable out points may be met. Yes, that's that nasty word - 'potentially', because not every point that's inside could be reached out as well.
+
+![](https://github.com/Jarosh/Exercises/blob/master/path-of-chess-knight/path-of-chess-knight-01.png?raw=true)
+
