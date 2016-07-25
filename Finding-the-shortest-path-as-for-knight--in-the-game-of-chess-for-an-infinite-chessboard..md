@@ -29,3 +29,6 @@ Ok, here we are... people with no math background but with a need to pass anothe
 First of all, don't get yourself caught. The task is not that much about calculating the minimal number of steps to a destination point, but more about figuring out whether that specific point could be reached out at all.
 
 Let's do some paperwork:
+
+![](https://github.com/Jarosh/Exercises/blob/master/path-of-chess-knight/path-of-chess-knight-01.png?raw=true)
+
