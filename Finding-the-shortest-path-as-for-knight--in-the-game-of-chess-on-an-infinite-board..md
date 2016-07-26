@@ -56,6 +56,8 @@ Have you guessed pattern yet? As for this specific 'diagonal', the sum of X and 
 
 ***
 
+**JavaScript** 
+
 ```javascript
 function solution(A, B) {
     return ( x/y >= 0.5 && x/y <= 2 && ( (x+y) % 3 == 0 ) )
