@@ -41,15 +41,15 @@ where 0.5 and 2 are ratios of X to Y describing our boundaries in between of tho
 ![](https://github.com/Jarosh/Exercises/blob/master/path-of-chess-knight/path-of-chess-knight-02.png?raw=true)
 
 If you have developed visualization skills, you may check what those orange dots stay for, If you don't then just take my word for it: those are for reachable points in between the boundaries. As you may see sequences of those orange dots are forming a sort of diagonals between 'opposite' reachable points (dark dots) along the boundaries. By 'opposite' in this case I mean points with swapped X and Y, e.g. (8,16) is an opposite of the (16,8) So, how could those 'diagonals' formed by orange dots described then? Easily enough: +1 on X-axis and -1 on Y-axis... until opposite reachable point along the boundary is reached out. Just think of it as:
-8;16
-9;15
-10;14
-11;13
-12;12
-13;11
-14;10
-15;9
-16;8
+- 8;16
+- 9;15
+- 10;14
+- 11;13
+- 12;12
+- 13;11
+- 14;10
+- 15;9
+- 16;8
 Have you guessed pattern yet? As for this specific 'diagonal', the sum of X and Y of every reachable point within it will be the same, but out interest not in the sum as such, but in the fact that the sum is divided by 3, hence we may extend out reachability checking expression with the following:
 > ( (x+y) % 3 == 0 )
 
