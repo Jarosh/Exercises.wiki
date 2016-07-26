@@ -50,7 +50,8 @@ If you have developed visualization skills, you may check what those orange dots
 - 14;10
 - 15;9
 - 16;8
-Have you guessed pattern yet? As for this specific 'diagonal', the sum of X and Y of every reachable point within it will be the same, but out interest not in the sum as such, but in the fact that the sum is divided by 3, hence we may extend out reachability checking expression with the following:
+
+Have you guessed pattern yet? As for this specific 'diagonal', the sum of X and Y of every reachable point on it will be the same, but our interest not in the sum as such, but in the fact that the sum is divided by 3, hence we may extend out reachebility checking expression with the following:
 > ( (x+y) % 3 == 0 )
 
 ```javascript
