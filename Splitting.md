@@ -29,7 +29,7 @@
 > * Expected worst-case time complexity is O(N);
 > * Expected worst-case space complexity is O(1), beyond input storage (not counting the storage required for input arguments).
 
-Elements of input arrays can be modified.
+> Elements of input arrays can be modified.
 
 ***
 
