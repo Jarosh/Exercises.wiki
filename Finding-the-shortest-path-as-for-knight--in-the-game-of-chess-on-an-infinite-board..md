@@ -74,9 +74,12 @@ Yeap! Believe it or not, so much words for these few lines of code :)
 **JavaScript** 
 
 ```javascript
-function solution(A, B) { // A for X-axis, B for Y-axis coordinates just for a sake of initial requirement
+// A for X-axis, B for Y-axis coordinates
+// just for a sake of initial naming requirement
+function solution(A, B) {
     return ( ( ( A/B >= 0.5 && A/B <= 2 ) || ( A/B <= -0.5 && A/B >= -2 ) ) && ( (A+B) % 3 == 0 ) )
-        // given assumption about A and B ranges makes a return of -2 impossible, but let this checking just be here
+        // given assumption about A and B ranges makes it hardly possible to get -2 as a return value
+        // however let this checking just be here to not show ourselves as inattentive persons
         ? ( ( (A+B)/3 <= 100000000 ) ? (A+B)/3 : -2
         : -1;
 }
