@@ -59,19 +59,25 @@ Have you guessed pattern yet? As for this specific 'diagonal', the sum of X and 
 
 As for the number of moves: because by one move you'd pass not more, not less but 3 squares, the total number of moves obviously can't be less than a sum of X and Y of the destination point  divided by 3.
 
-Furthermore, since
+Furthermore and finally, since
+
 > A and B are integers within the range [-100,000,000...100,000,000]
-we should consider calculations for quadrants other then I. Luckily 
+
+we should consider calculations for all quadrants, not only the I. Luckily it's just about adding another modification of our preliminary check with changed sign:
+
+> ( A/B <= -0.5 && A/B >= -2 )
 
 ***
+
+Yeap! Believe it or not, so much words for these few lines of code :)
 
 **JavaScript** 
 
 ```javascript
 function solution(A, B) { // A for X-axis, B for Y-axis coordinates just for a sake of initial requirement
-    return ( A/B >= 0.5 && A/B <= 2 && ( (A+B) % 3 == 0 ) )
-        // assumption about A and B ranges makes a return of -2 impossible, but let this checking just be here
-        ? ( ( (A+B)/3 <= -2 ) ? (A+B)/3 : -2
+    return ( ( ( A/B >= 0.5 && A/B <= 2 ) || ( A/B <= -0.5 && A/B >= -2 ) ) && ( (A+B) % 3 == 0 ) )
+        // given assumption about A and B ranges makes a return of -2 impossible, but let this checking just be here
+        ? ( ( (A+B)/3 <= 100000000 ) ? (A+B)/3 : -2
         : -1;
 }
 ```
