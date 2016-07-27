@@ -69,7 +69,7 @@ we should consider calculations for all quadrants, not only the I. Luckily it's 
 
 ***
 
-Yeap! Believe it or not, so much words for these few lines of code :)
+Yeap! Believe it or not, here's the eventual solution :)
 
 **JavaScript** 
 
