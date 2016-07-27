@@ -5,7 +5,7 @@
 
 > For example, given integer X = 5 and array A such that:
 
-> `A = [5, 5, 1, 7, 2, 3, 5]
+> `A = [5, 5, 1, 7, 2, 3, 5]`
 
 > K equals 4, because:
 
@@ -14,7 +14,7 @@
 
 > Write a function:
 
-> `int solution(int X, int A[], int N);
+> `int solution(int X, int A[], int N);`
 
 > that, given an integer X and a non-empty zero-indexed array A consisting of N integers, returns the value of index K satisfying the above conditions. It can be shown such index K always exists and it is unique.
 
