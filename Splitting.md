@@ -33,4 +33,22 @@
 
 ***
 
-...
+**JavaScript** 
+
+```javascript
+// N is gonna be a dummy argument placeholder just for a sake of initial requirement;
+// whatever you pass as N will be overridden by an actual array length.
+function solution(X, A, N) {
+    N = A.length;
+    var sum = seg = 0;
+    for (var i=0; i<N; i++) {
+        if (A[i]==X) {
+            sum++;
+            seg++;
+        } else {
+            seg = 0;
+        }
+    }
+    return (sum>seg) ? (N-sum) : N;
+}
+```
