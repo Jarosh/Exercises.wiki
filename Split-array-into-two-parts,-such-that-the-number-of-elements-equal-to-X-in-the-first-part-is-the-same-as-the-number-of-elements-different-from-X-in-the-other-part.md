@@ -33,11 +33,32 @@
 
 ***
 
-**JavaScript** 
+Except for one edge case the solution is as simple as counting for a number of X within the A and then calculating
+K as that number substracted from array length... Just think of it a bit:
+- assume there're e.g. 4 occurences of X within given A;
+- divide an array by cutting 4 element from the right;
+- whatever remained is gonna be on the left;
+- even if after such a cut some of X's was lost on the right - not a big deal,
+logically enough every X 'lost' on the right side is kinda gracefully nivelated by a non-X on the left side.
+
+[3,5,1,5,7,8,3,2,8] -> [3,5,1,5,7,8,3 | 2,8]
+2 of X to the left = 2 of non-X to the right
+
+[3,5,1,5,7,8,5,5,8] -> [3,5,1,5,7 | 8,5,5,8]
+2 of X to the left = 2 of non-X to the right
+
+As for an exception mentioned earlier, described solution will fail when all the X values
+are grouped in one right most sequence, e.g. [3,5,5,5,5] for X=5; cutting 4 elements from the right
+eventually will give you an index of 1 thus leaving no elements equal to X on the left at all,
+but as you may remember according to the condition it's the first (i.e. left) part of an array
+that must contain some X in quantity equal to a quantity of non-X's in the second part (i.e. right).
+And as for this very edge case we're gonna return just length of an input array (for K = N, A[K..N-1]  does not contain any elements).
+
+**JavaScript**
 
 ```javascript
 // N is gonna be a dummy argument placeholder just for a sake of initial requirement;
-// whatever you pass as N will be overridden by an actual array length.
+// whatever you pass as N will be overridden anyway by an actual array length.
 function solution(X, A, N) {
     N = A.length;
     var sum = seg = 0;
