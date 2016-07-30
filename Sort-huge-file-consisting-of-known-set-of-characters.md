@@ -1,5 +1,8 @@
-> Given: huge (few GB+) text file that consists of digits from 0 to 9.
-> Task: print content to a console in a sorted order in optimal time. 
+> Given: huge (GB+) text file that consists of digits from 0 to 9.
+
+> Task: print content to a console in a sorted order in optimal time.
+
+> Note: algorithm itself should run in optimal time, efficiency of different filesystem functions could be neglected.
 
 ***
 
@@ -15,7 +18,23 @@ Firstly you'll have to load all the file content into a string, then sort in in 
 **PHP**
 
 ```php
-function sort_file() {
+function solution($filename) {
+    $out = array_fill(0,10,0);
+    $inp = fopen($filename,'r');
     
+    // read at max. 10MB at a time
+    while ($buf=fread($inp, 1024*1024*10)) {
+        for ($i=0, $l=strlen($buf); $i<$l; $i++) {
+            $out[intval($buf[$i])]++;
+        }
+    }
+    
+    fclose($inp);
+    
+    foreach ($out as $k=>$v) {
+        for ($i=0; $i<$v; $i++) {
+            echo $k;
+        }
+    }
 }
 ```
