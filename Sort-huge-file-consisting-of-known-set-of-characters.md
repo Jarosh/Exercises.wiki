@@ -6,8 +6,9 @@
 
 ***
 
-Firstly you'll have to load all the file content into a string, then sort it in memory by applying any sort algorithm that you're able to implement from scratch, than... Just kidding :)
+Firstly you'll have to load all the file content into a string, then sort it in memory by applying any sorting algorithm that you're able to implement from scratch, than... Just kidding :)
 
+Solution:
 - Read file stream character by character in a loop.
 - Count number of entries of every character.
 - Print characters from the smallest to the biggest in a quantity depending on saved counters.
