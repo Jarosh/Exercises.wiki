@@ -1,0 +1,1 @@
+Here I'll collect miscellaneous programming problems, interview questions and whatever is used more to test ability to think in general, but not specific programming skills.
