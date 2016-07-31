@@ -64,6 +64,6 @@ function solution(X, A, N) {
             seg = 0;
         }
     }
-    return (sum>seg) ? (N-sum) : N;
+    return (A[N-1]!=X || sum>seg) ? (N-sum) : N;
 }
 ```
