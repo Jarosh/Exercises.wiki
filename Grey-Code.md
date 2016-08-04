@@ -17,10 +17,10 @@
 > A Demonstration of the above steps: Generating the list of 3-bit Grey Codes from 2-Bit Grey Codes:
 
 > 1. __2-bit list of codes:__ 00, 01, 11, 10
-> 2. Reverse/Reflect the above list: __10, 11, 01, 00__
-> 3. Prefix Old Entries with 0: __000, 001, 011, 010__
-> 4. Prefix Reflected List with 1: __110, 111, 101, 100__
-> 5. Concatenate the lists obtained in the last two steps: __000, 001, 011, 010, 110, 111, 101, 100__
+> 2. __Reverse/Reflect the above list:__ 10, 11, 01, 00
+> 3. __Prefix Old Entries with 0:__ 000, 001, 011, 010
+> 4. __Prefix Reflected List with 1:__ 110, 111, 101, 100
+> 5. __Concatenate the lists obtained in the last two steps:__ 000, 001, 011, 010, 110, 111, 101, 100
 
 > __Your Task__
 
