@@ -53,3 +53,7 @@
 > __Sample Output #3:__ 111 101 100
 
 > __Explanation for Sample #3:__ Since N = 3, these are the three last elements in the list of Grey Codes of 3-bit length 
+
+***
+
+More reading: https://en.wikipedia.org/wiki/Gray_code
