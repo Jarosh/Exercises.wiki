@@ -57,3 +57,11 @@
 ***
 
 More reading: https://en.wikipedia.org/wiki/Gray_code
+
+The whole solution can be done with bitwise opearions and a bit of magic.
+
+```php
+function solution($n) {
+    echo 0 . ' ';
+}
+```
